@@ -1,0 +1,17 @@
+{% if include.entries.size > 0 %}
+<section class="section branch-entries" aria-labelledby="{{ include.id }}">
+  <div class="section-heading"><h2 id="{{ include.id }}">{{ include.title }}</h2></div>
+  <div class="entry-grid">
+    {% for entry in include.entries %}
+    <article class="entry-card">
+      {% if entry.image and entry.kind == 'result' and entry.detail_only != true %}<img src="{{ entry.image | relative_url }}" alt="" loading="lazy">{% endif %}
+      <div class="entry-copy">
+        <h3><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></h3>
+        <p>{{ entry.description }}</p>
+        {% if entry.meta %}<p class="entry-meta">{{ entry.meta }}</p>{% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}

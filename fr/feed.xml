@@ -1,0 +1,32 @@
+---
+layout: null
+permalink: /fr/feed.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ site.title | xml_escape }}</title>
+    <language>fr</language>
+    <description>{{ site.data.ui.fr.description | xml_escape }}</description>
+    <link>{{ '/fr/' | absolute_url }}</link>
+    <atom:link href="{{ '/fr/feed.xml' | absolute_url }}" rel="self" type="application/rss+xml"/>
+    {% assign notes = site.posts | where: 'research_note', true %}
+    {% assign current = site.posts | where: 'research_topic', 'cuprite' %}
+    {% assign astro = site.posts | where: 'personal_note', true %}
+    {% assign posts = current | concat: notes | concat: astro %}
+    {% for post in posts %}
+      {% assign french_url = post.destination | prepend: '/fr' %}
+      {% if post.translation_url %}{% assign french_url = post.translation_url %}{% endif %}
+      {% assign french_page = site.pages | where: 'url', french_url | first %}
+      {% if french_page %}
+      <item>
+        <title>{{ french_page.title | xml_escape }}</title>
+        <description>{{ french_page.description | xml_escape }}</description>
+        <pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
+        <link>{{ french_url | absolute_url }}</link>
+        <guid isPermaLink="true">{{ french_url | absolute_url }}</guid>
+      </item>
+      {% endif %}
+    {% endfor %}
+  </channel>
+</rss>

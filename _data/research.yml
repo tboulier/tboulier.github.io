@@ -1,0 +1,21 @@
+cu2o:
+  title: Cu₂O Rydberg excitons
+  url: /research/cu2o/
+  image: /assets/images/research/cu2o-setup.png
+  alt: A pulsed laser illuminates a cooled cuprous oxide crystal. The emitted light is sent to a spectrometer and a streak camera.
+  caption: Schematic of time-resolved emission spectroscopy in cuprous oxide.
+  summary: Hydrogen-like excitons in a semiconductor, with a view toward strong optical nonlinearities.
+cold-atoms:
+  title: Cold atoms
+  url: /research/cold-atoms/
+  image: /assets/images/research/cold-atoms-setup.png
+  alt: Two counterpropagating beams form an optical lattice. Atoms occupy the periodic potential wells.
+  caption: Schematic of a one-dimensional cut through an optical lattice.
+  summary: Rydberg interactions, decoherence and Floquet engineering with ultracold atoms.
+exciton-polaritons:
+  title: Exciton-polaritons
+  url: /research/exciton-polaritons/
+  image: /assets/images/research/polariton-setup.png
+  alt: A semiconductor quantum well lies between two cavity mirrors. A pump enters the cavity and the emitted light is imaged.
+  caption: Schematic of optical excitation and collection from a semiconductor microcavity.
+  summary: Quantum fluids of light, quantized vortices and squeezing in semiconductor microcavities.

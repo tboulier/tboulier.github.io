@@ -1,0 +1,12 @@
+---
+layout: page
+---
+{% assign ui = site.data.ui[page.lang] %}
+<section class="section branch-index" aria-label="{{ ui.research_areas }}">
+  {% include research-branches.html heading=2 %}
+</section>
+{% if page.lang == 'fr' %}
+  {% include team-context-fr.html %}
+{% else %}
+  {% include team-context.html %}
+{% endif %}

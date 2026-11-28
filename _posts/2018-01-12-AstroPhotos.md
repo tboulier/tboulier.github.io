@@ -1,4 +1,8 @@
 ---
+translation_url: /fr/astrophotographie/
+personal_note: true
+hide_date: true
+image_alt: Saturn and several of its moons against a dark sky.
 layout: post
 title:  "Astrophotography"
 author: Thomas
@@ -8,14 +12,15 @@ featured: false
 hidden: false
 ---
 
-*As a **hobby**, I also enjoy spending some nights under a beautiful dark sky.*
+Astrophotography is a hobby of mine. I like spending clear nights photographing planets and deep-sky objects, especially emission nebulae.
 
-I delight in taking (hopefully) aestetic pictures of planets and nebulae. 
-For this, I mostly use an old 8" [Schmidt–Cassegrain](https://en.wikipedia.org/wiki/Schmidt%E2%80%93Cassegrain_telescope) telescope on a motorized German mount, a simple DSRL (Canon 650D), and some slow-learned voodoo to make pictures of my favorite objects.
-Some of my most recent picture are made with upgraded gear (astronomy-dedicated cooled CMOS camera, narrowband filters, 10" Newtonian telescope).
+For deep-sky imaging I now use a **250 mm (10-inch) Sky-Watcher Newtonian** with a cooled CMOS astronomy camera and narrowband filters. I combine many tracked exposures to bring out faint structure in the gas. On emission nebulae, filters that isolate lines such as hydrogen-alpha and doubly ionized oxygen help reveal different parts of the same cloud, even under a bright sky.
 
-Some of my best pictures are on my [Astrobin page](https://www.astrobin.com/users/AstroPanda/). Here are a few example:
+My earlier setup was an **8-inch Celestron C8 Schmidt–Cassegrain with StarBright XLT coatings** and a Canon EOS 650D DSLR on a motorized equatorial mount. This gallery includes images made over the years with different setups.
 
+More images and acquisition details are on [AstroBin](https://www.astrobin.com/users/AstroPanda/).
+
+## Selected images
 ![Cygnus' Veil Nebula](/assets/images/Dentelle-Mosaic-Hubble.jpg "NGC6960")
 
 ![Details of the Rosette Nebula](/assets/images/Rosette_2.jpg "Caldwell 49")

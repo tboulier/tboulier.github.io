@@ -1,0 +1,30 @@
+---
+layout: default
+---
+{% assign ui = site.data.ui[page.lang] %}
+{% assign branch = site.data.research[page.branch] %}
+{% assign prefix = '' %}
+{% if page.lang == 'fr' %}
+  {% assign prefix = '/fr' %}
+  {% assign branch = site.data.research_fr[page.branch] %}
+{% endif %}
+<nav class="breadcrumb" aria-label="{{ ui.breadcrumb }}"><a href="{{ '/research/' | prepend: prefix | relative_url }}">{{ ui.search }}</a></nav>
+<header class="page-heading branch-heading">
+  <h1>{{ branch.title }}</h1>
+  <p class="lede">{{ page.description }}</p>
+</header>
+<div class="branch-intro">
+  <div class="prose">{{ content }}</div>
+  <figure>
+    <img src="{{ branch.image | relative_url }}" alt="{{ branch.alt | escape }}" width="1200" height="600">
+    <figcaption>{{ branch.caption }}</figcaption>
+  </figure>
+</div>
+
+{% assign entries = site.pages | where: 'branch', page.branch | where: 'lang', page.lang | sort: 'order' %}
+{% assign projects = entries | where: 'kind', 'project' %}
+{% assign results = entries | where: 'kind', 'result' %}
+{% assign notes = entries | where: 'kind', 'summary' %}
+{% include research-entry-list.html title=ui.projects id="projects" entries=projects %}
+{% include research-entry-list.html title=ui.results id="results" entries=results %}
+{% include research-entry-list.html title=ui.further id="further-papers" entries=notes %}

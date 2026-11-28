@@ -1,0 +1,24 @@
+<ul class="publication-list">
+  {% assign ui = site.data.ui[page.lang] %}
+  {% for paper in include.papers %}
+    {% assign paper_title = paper.title %}
+    {% assign venue = paper.venue %}
+    {% if page.lang == 'fr' %}
+      {% assign paper_title = paper.title_fr | default: paper.title %}
+      {% assign venue = paper.venue_fr | default: paper.venue %}
+    {% endif %}
+    {% assign access_label = paper.open_label | default: ui.open_access %}
+    <li class="publication">
+      <span class="pub-year">{{ paper.year }}</span>
+      <div>
+        <h3><a href="{{ paper.doi | default: paper.open }}">{{ paper_title | escape }}</a></h3>
+        <p>{{ paper.authors | escape }}</p>
+        <p class="journal">{{ venue | escape }}</p>
+      </div>
+      <div class="paper-links">
+        {% if paper.doi %}<a class="pill" href="{{ paper.doi }}" aria-label="{{ ui.doi_for }} {{ paper_title | escape }}">DOI</a>{% endif %}
+        {% if paper.open %}<a class="pill" href="{{ paper.open }}" aria-label="{{ ui.access_link_for }} {{ paper_title | escape }}">{{ access_label }}</a>{% endif %}
+      </div>
+    </li>
+  {% endfor %}
+</ul>
