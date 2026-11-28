@@ -1,5 +1,7 @@
 ---
-layout: post
+research_note: true
+layout: legacy-research
+destination: /research/exciton-polaritons/squeezing/
 title:  "Squeezing of light with exciton-polariton interactions"
 author: Thomas
 categories: [ Quantum optics, Exciton-polaritons, Quantum fluids of light, Strongly interacting bosons ]

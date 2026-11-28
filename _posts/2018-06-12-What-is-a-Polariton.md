@@ -1,5 +1,7 @@
 ---
-layout: post
+research_note: true
+layout: legacy-research
+destination: /research/exciton-polaritons/
 title:  "What is an exciton-polariton?"
 author: Thomas
 categories: [ Interacting Bosonic systems, Exciton-polariton ]

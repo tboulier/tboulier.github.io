@@ -1,5 +1,7 @@
 ---
-layout: post
+research_note: true
+layout: legacy-research
+destination: /research/exciton-polaritons/vortices/
 title:  "Quanta of vorticity in exciton-polariton superfluids"
 author: Thomas
 categories: [ Interacting Bosonic systems, Exciton-polariton ]

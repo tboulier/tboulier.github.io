@@ -1,0 +1,94 @@
+en:
+  tagline: Experimental quantum physics
+  description: Experimental quantum physicist and Professor at INSA Toulouse, working on Rydberg excitons and quantum optics at LPCNO.
+  skip: Skip to content
+  main_navigation: Main navigation
+  search: Research
+  publications: Publications
+  teaching: Teaching
+  style: Style
+  journal_style: Journal style
+  to_modern: Switch to modern style
+  to_journal: Switch to journal style
+  contact: Contact and profiles
+  email: Email
+  personal: Personal interests
+  hobby: Personal hobby
+  astro: Astrophotography (hobby)
+  astro_path: /hobby/astronomy/photography/2018/01/12/AstroPhotos.html
+  breadcrumb: Breadcrumb
+  projects: Funded projects
+  results: Major results
+  further: Further papers
+  project: Funded project
+  result: Research result
+  open_access: Open access
+  doi_for: DOI for
+  access_link_for: Link for
+  research_areas: Research areas
+  selected_papers: Selected publications
+  more_papers: More publications
+  career: Academic career
+  all_research: All research
+  explore_research: Explore my research
+  professor: "Professor at "
+  hero_lead_start: I lead a small group in the
+  opto_name: Quantum Optoelectronics team
+  hero_lead_end: We study Rydberg excitons in cuprous oxide to understand how to make photons interact strongly.
+  cuprous_oxide: Cuprous oxide
+  chart_label: View full-size Cu₂O exciton lifetime chart
+  chart_alt: Measured lifetimes rise from 3.1 picoseconds at n = 3 to around 22 picoseconds at n = 9. Error bars show the reported uncertainties.
+  chart_title: Rydberg exciton lifetimes.
+  chart_caption: The measured lifetimes of the S states rise with principal quantum number and then level off. Data from
+  chart_source: Chakrabarti et al., Table 1
+  chart_image: /assets/images/cu2o-lifetimes.png
+  paper_profiles: Publication profiles
+  preprints: Preprints
+  journal_articles: Journal articles
+fr:
+  tagline: Physique quantique expérimentale
+  description: Physicien expérimental et professeur à l’INSA Toulouse. J’étudie les excitons de Rydberg et l’optique quantique au LPCNO.
+  skip: Aller au contenu
+  main_navigation: Navigation principale
+  search: Recherche
+  publications: Publications
+  teaching: Enseignement
+  style: Style
+  journal_style: Style revue
+  to_modern: Passer au style moderne
+  to_journal: Passer au style revue
+  contact: Contact et profils
+  email: Courriel
+  personal: Centres d’intérêt personnels
+  hobby: Loisir personnel
+  astro: Astrophotographie (loisir)
+  astro_path: /fr/astrophotographie/
+  breadcrumb: Fil d’Ariane
+  projects: Projets financés
+  results: Résultats marquants
+  further: Autres articles
+  project: Projet financé
+  result: Résultat de recherche
+  open_access: Accès libre
+  doi_for: DOI de l’article
+  access_link_for: Lien vers l’article
+  research_areas: Axes de recherche
+  selected_papers: Publications choisies
+  more_papers: Toutes les publications
+  career: Parcours académique
+  all_research: Voir les axes de recherche
+  explore_research: Découvrir mes recherches
+  professor: Professeur à l’
+  hero_lead_start: Je dirige un petit groupe au sein de l’équipe
+  opto_name: Optoélectronique quantique
+  hero_lead_end: Nous étudions les excitons de Rydberg dans l’oxyde cuivreux pour comprendre comment faire interagir fortement les photons.
+  cuprous_oxide: Oxyde cuivreux
+  chart_label: Afficher en grand le graphique des durées de vie des excitons dans Cu₂O
+  chart_alt: La durée de vie mesurée passe de 3,1 picosecondes pour n = 3 à environ 22 picosecondes pour n = 9. Les barres indiquent les incertitudes publiées.
+  chart_title: Durée de vie des excitons de Rydberg.
+  chart_caption: La durée de vie mesurée des états S augmente avec le nombre quantique principal, puis atteint un plateau. Données de
+  chart_source: Chakrabarti et al., tableau 1
+  chart_image: /assets/images/research/cu2o-lifetimes-fr.png
+  paper_profiles: Profils bibliographiques
+  preprints: Prépublications
+  journal_articles: Articles publiés

@@ -1,5 +1,7 @@
 ---
-layout: post
+research_note: true
+layout: legacy-research
+destination: /research/cold-atoms/floquet-instabilities/
 title:  "Parametric instabilities in Bosonic Floquet systems"
 author: Thomas
 categories: [ Cold Atoms, Bosonic lattices, Floquet systems, Strongly correlated systems ]

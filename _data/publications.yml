@@ -1,0 +1,74 @@
+- year: 2026
+  title: Spin-Valley Relaxation of Rydberg Excitons
+  title_fr: Relaxation du spin et de la vallée des excitons de Rydberg
+  authors: V. Jindal, K. Mourzidis, M. Semina, D. Lagarde, A. Balocchi, P. Renucci, T. Boulier, T. Taniguchi, K. Watanabe, M. Glazov, and X. Marie
+  venue: Physical Review Letters 137, 216403
+  doi: https://doi.org/10.1103/ddrf-yxd4
+  open: https://arxiv.org/abs/2604.07280
+  open_label: arXiv
+  featured: true
+- year: 2026
+  title: "Emission Dynamics of Rydberg Excitons in Cu₂O: Distinguishing Second Harmonic Generation from Secondary Emission"
+  title_fr: Dynamique d’émission des excitons de Rydberg dans Cu₂O et distinction entre seconde harmonique et émission secondaire
+  authors: K. Morin, P. Chakrabarti, D. Lagarde, M. Mauguet, S. Zielińska-Raczyńska, D. Ziemkiewicz, X. Marie, and T. Boulier
+  venue: arXiv:2601.05372 · Preprint
+  venue_fr: arXiv:2601.05372 · Prépublication
+  open: https://arxiv.org/abs/2601.05372
+  open_label: arXiv
+  preprint: true
+- year: 2025
+  title: Direct Measurement of the Lifetime and Coherence Time of Cu₂O Rydberg Excitons
+  title_fr: Mesure directe de la durée de vie et du temps de cohérence des excitons de Rydberg dans Cu₂O
+  authors: P. Chakrabarti, K. Morin, D. Lagarde, X. Marie, and T. Boulier
+  venue: Physical Review Letters 134, 126902
+  doi: https://doi.org/10.1103/PhysRevLett.134.126902
+  open: https://arxiv.org/abs/2410.07355
+  open_label: arXiv
+  featured: true
+- year: 2024
+  title: Large-scale characterization of Cu₂O monocrystals via Rydberg excitons
+  title_fr: Caractérisation à grande échelle de monocristaux de Cu₂O par les excitons de Rydberg
+  authors: K. Morin, D. Lagarde, A. Gillet, X. Marie, and T. Boulier
+  venue: Physical Review Materials 8, 026202
+  doi: https://doi.org/10.1103/PhysRevMaterials.8.026202
+  open: https://arxiv.org/abs/2402.02948
+  open_label: arXiv
+- year: 2022
+  title: Self-Kerr Effect across the Yellow Rydberg Series of Excitons in Cu₂O
+  title_fr: Effet Kerr optique dans la série jaune des excitons de Rydberg dans Cu₂O
+  authors: C. Morin, J. Tignon, J. Mangeney, S. Dhillon, G. Czajkowski, K. Karpiński, S. Zielińska-Raczyńska, D. Ziemkiewicz, and T. Boulier
+  venue: Physical Review Letters 129, 137401
+  doi: https://doi.org/10.1103/PhysRevLett.129.137401
+- year: 2019
+  title: "Parametric Instabilities in a 2D Periodically Driven Bosonic System: Beyond the Weakly Interacting Regime"
+  title_fr: Instabilités paramétriques dans un gaz de Bose bidimensionnel sous excitation périodique, au-delà du régime d’interactions faibles
+  authors: T. Boulier, J. Maslek, M. Bukov, C. Bracamontes, E. Magnan, S. Lellouch, E. Demler, N. Goldman, and J. V. Porto
+  venue: Physical Review X 9, 011047
+  doi: https://doi.org/10.1103/PhysRevX.9.011047
+  open: https://arxiv.org/abs/1808.07637
+  open_label: arXiv
+  featured: true
+- year: 2017
+  title: Spontaneous avalanche dephasing in Rydberg ensembles
+  title_fr: Déphasage spontané en avalanche dans les ensembles de Rydberg
+  authors: T. Boulier, E. Magnan, C. Bracamontes, J. Maslek, J. Young, E. A. Goldschmidt, A. V. Gorshkov, S. L. Rolston, and J. V. Porto
+  venue: Physical Review A 96, 053409
+  doi: https://doi.org/10.1103/PhysRevA.96.053409
+  open: https://arxiv.org/abs/1709.02460
+  open_label: arXiv
+- year: 2016
+  title: Injection of Orbital Angular Momentum and Storage of Quantized Vortices in Polariton Superfluids
+  title_fr: Injection de moment angulaire orbital et stockage de vortex quantifiés dans les superfluides de polaritons
+  authors: T. Boulier, E. Cancellieri, N. D. Sangouard, Q. Glorieux, A. V. Kavokin, D. M. Whittaker, E. Giacobino, and A. Bramati
+  venue: Physical Review Letters 116, 116402
+  doi: https://doi.org/10.1103/PhysRevLett.116.116402
+  open: https://arxiv.org/abs/1509.02680
+  open_label: arXiv
+- year: 2014
+  title: Polariton-generated intensity squeezing in semiconductor micropillars
+  title_fr: Compression du bruit d’intensité par les polaritons dans des micropiliers semiconducteurs
+  authors: T. Boulier, M. Bamba, A. Amo, C. Adrados, A. Lemaître, E. Galopin, I. Sagnes, J. Bloch, C. Ciuti, E. Giacobino, and A. Bramati
+  venue: Nature Communications 5, 3260
+  doi: https://doi.org/10.1038/ncomms4260
+  open: https://www.nature.com/articles/ncomms4260
+  featured: true

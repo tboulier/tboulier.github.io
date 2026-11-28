@@ -1,44 +1,24 @@
-# Site
-name: "Thomas Boulier, PhD"
-description: "Experimental Quantum Physicist, currently holding a Junior Research Chair at Ecole Normale Supérieure (Paris)"
-intro: "Hi! I'm a researcher in experimental quantum physics. I focus on exploring systems of many bosonic particles in strong interaction. I'm especially interested in giving interactions to photons. I've worked with two types of systems: Exciton-polaritons in semiconductors and ultra-cold atoms in optical lattices, and I have a strong interest in merging techniques from these two fields. Most of my recent research was funded by the European Union’s Horizon 2020 research and innovation programme (Marie Skłodowska-Curie fellowship)."
-meta_description: "Welcome to my page!"
-logo: 'assets/images/panda.jpg'
-me: 'assets/images/me.jpg'
-favicon: 'assets/images/panda.jpg'
-baseurl: /
-#google_analytics: 'UA-46278016-1'
-disqus: 'tboulier'
-#mailchimp-list: 'https://wowthemes.us11.list-manage.com/subscribe/post?u=8aeb20a530e124561927d3bd8&amp;id=8c3d2d214b'
-
-# Authors
-authors:
-  Thomas:
-    name: Thomas
-    display_name: Thomas
-    #gravatar: e56154546cf4be74e393c62d1ae9f9d4
-    email: bouliertom@gmail.com
-    #web: https://www.wowthemes.net
-    #twitter: https://twitter.com/wowthemesnet
-    description: "Hi! I'm a researcher in experimental quantum physics. I focus on exploring systems of many bosonic particles in strong interaction. I'm especially interested in giving interactions to photons. I've worked with two types of systems: Exciton-polaritons in semiconductors and ultra-cold atoms in optical lattices, and I have a strong interest in merging techniques from these two fields. Most of my recent research was funded by the European Union’s Horizon 2020 research and innovation programme (Marie Skłodowska-Curie fellowship)."
-
-# Plugins
-plugins: 
-  - jekyll-paginate
-  - jekyll-archives
-    
-# Archives
-jekyll-archives:
-  enabled:
-    - categories
-  layout: archive
-  permalinks:
-    category: '/category/:name/'
-    
-# Pagination 
-paginate: 6
-paginate_path: /page:num/
-    
-# Other
+title: Thomas Boulier
+name: Thomas Boulier
+description: Experimental quantum physicist and Professor at INSA Toulouse, working on Rydberg excitons and quantum optics at LPCNO.
+url: https://tboulier.github.io
+baseurl: ""
+email: boulier@insa-toulouse.fr
+orcid: https://orcid.org/0000-0002-7886-5624
+hal: https://cv.hal.science/tboulier
+scholar: https://scholar.google.com/citations?user=QNksYOEAAAAJ&hl=en
+insa_url: https://www.insa-toulouse.fr/
+lpcno_url: https://lpcno.insa-toulouse.fr/
+opto_url: https://lpcno.insa-toulouse.fr/research-groups/quantum-optoelectronics-group/
 markdown: kramdown
 highlighter: rouge
+opto_fr_url: https://lpcno.insa-toulouse.fr/equipes/optoelectronique-quantique/
+defaults:
+  - scope:
+      path: ""
+    values:
+      lang: en
+  - scope:
+      path: fr
+    values:
+      lang: fr

@@ -1,0 +1,34 @@
+---
+layout: default
+---
+{% assign ui = site.data.ui[page.lang] %}
+{% assign branch = site.data.research[page.branch] %}
+{% assign branch_title = branch.title %}
+{% assign prefix = '' %}
+{% if page.lang == 'fr' %}
+  {% assign prefix = '/fr' %}
+  {% assign branch_title = site.data.research_fr[page.branch].title %}
+{% endif %}
+<nav class="breadcrumb" aria-label="{{ ui.breadcrumb }}">
+  <a href="{{ '/research/' | prepend: prefix | relative_url }}">{{ ui.search }}</a>
+  <span aria-hidden="true">/</span>
+  <a href="{{ branch.url | prepend: prefix | relative_url }}">{{ branch_title }}</a>
+</nav>
+<article>
+  <header class="page-heading branch-heading">
+    {% case page.kind %}
+      {% when 'project' %}<p class="eyebrow">{{ ui.project }}</p>
+      {% when 'result' %}<p class="eyebrow">{{ ui.result }}</p>
+    {% endcase %}
+    <h1>{{ page.title | escape }}</h1>
+    <p class="lede">{{ page.description }}</p>
+    {% if page.meta %}<p class="article-date">{{ page.meta }}</p>{% endif %}
+  </header>
+  {% if page.image %}
+    <figure class="article-figure">
+      <a class="figure-link" href="{{ page.image | relative_url }}"><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}"></a>
+      {% if page.caption %}<figcaption>{{ page.caption | markdownify }}</figcaption>{% endif %}
+    </figure>
+  {% endif %}
+  <div class="prose">{{ content }}</div>
+</article>

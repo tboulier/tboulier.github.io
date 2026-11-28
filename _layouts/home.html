@@ -1,0 +1,42 @@
+---
+layout: default
+---
+{% assign language = page.lang | default: 'en' %}
+{% assign ui = site.data.ui[language] %}
+{% assign prefix = '' %}
+{% assign opto_url = site.opto_url %}
+{% if language == 'fr' %}
+  {% assign prefix = '/fr' %}
+  {% assign opto_url = site.opto_fr_url %}
+{% endif %}
+<section class="hero" aria-labelledby="name">
+  <div class="hero-copy">
+    <p class="eyebrow">{{ ui.tagline }}</p>
+    <h1 id="name">Thomas<br> Boulier</h1>
+    <p class="hero-role">{{ ui.professor }}<a href="{{ site.insa_url }}">INSA Toulouse</a> <span>·</span> <a href="{{ site.lpcno_url }}">LPCNO</a></p>
+    <p class="lede">{{ ui.hero_lead_start }} <a href="{{ opto_url }}">{{ ui.opto_name }}</a>. {{ ui.hero_lead_end }}</p>
+    <div class="actions">
+      <a class="button" href="{{ '/research/' | prepend: prefix | relative_url }}">{{ ui.explore_research }}</a>
+    </div>
+  </div>
+  <figure class="hero-figure">
+    <div class="figure-topline"><span>{{ ui.cuprous_oxide }}</span><span>Cu<sub>2</sub>O</span></div>
+    <a class="hero-plot" href="{{ ui.chart_image | relative_url }}" aria-label="{{ ui.chart_label }}">
+      <img src="{{ ui.chart_image | relative_url }}" alt="{{ ui.chart_alt | escape }}" width="1144" height="660" fetchpriority="high">
+    </a>
+    <figcaption><strong>{{ ui.chart_title }}</strong> {{ ui.chart_caption }} <a href="https://arxiv.org/html/2410.07355v1#S0.T1">{{ ui.chart_source }}</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</figcaption>
+  </figure>
+</section>
+<section class="section" aria-labelledby="research-heading">
+  <div class="section-heading"><h2 id="research-heading">{{ ui.search }}</h2><a class="text-link" href="{{ '/research/' | prepend: prefix | relative_url }}">{{ ui.all_research }}</a></div>
+  {% include research-branches.html heading=3 %}
+</section>
+<section class="section" aria-labelledby="papers-heading">
+  <div class="section-heading"><h2 id="papers-heading">{{ ui.selected_papers }}</h2><a class="text-link" href="{{ '/publications/' | prepend: prefix | relative_url }}">{{ ui.more_papers }}</a></div>
+  {% assign featured_papers = site.data.publications | where: "featured", true %}
+  {% include publication-list.html papers=featured_papers %}
+</section>
+<section class="section career-section" aria-labelledby="career-heading">
+  <h2 id="career-heading">{{ ui.career }}</h2>
+  {% include career.html %}
+</section>

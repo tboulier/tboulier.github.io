@@ -1,0 +1,10 @@
+<ol class="career-list">
+  {% assign roles = site.data.career %}
+  {% if page.lang == 'fr' %}{% assign roles = site.data.career_fr %}{% endif %}
+  {% for role in roles %}
+    <li>
+      <span class="career-date">{{ role.dates }}</span>
+      <div><h3>{{ role.title }}</h3><p>{{ role.institution }}</p></div>
+    </li>
+  {% endfor %}
+</ol>

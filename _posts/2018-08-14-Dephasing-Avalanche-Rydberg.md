@@ -1,5 +1,7 @@
 ---
-layout: post
+research_note: true
+layout: legacy-research
+destination: /research/cold-atoms/avalanche-dephasing/
 title:  "Avalanche dephasing in large Rydberg systems"
 author: Thomas
 categories: [ Cold Atoms, Bosonic lattices, Rydbergs, Strongly correlated systems ]

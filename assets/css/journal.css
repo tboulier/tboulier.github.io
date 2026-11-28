@@ -1,0 +1,97 @@
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("../fonts/instrument-serif.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+.journal-style {
+  --paper: #faf8f4;
+  --surface: #faf8f4;
+  --ink: #252622;
+  --muted: #595650;
+  --blue: #8f432f;
+  --blue-dark: #71311f;
+  --teal: #8f432f;
+  --teal-wash: #f2e8df;
+  --rule: #ddcfc3;
+  --radius: 0;
+  --serif: "Instrument Serif", Georgia, serif;
+}
+.journal-style h1, .journal-style h2, .journal-style h3 {
+  font-family: var(--serif);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: normal;
+}
+.journal-style h2 { font-size: clamp(2.35rem, 5vw, 3.9rem); }
+.journal-style h3 { font-size: 1.8rem; }
+.journal-style .site-header { background: transparent; }
+.journal-style .brand { font: 1.65rem/1 var(--serif); }
+.journal-style .brand span {
+  width: 2.2rem;
+  height: 2.2rem;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--blue);
+  font: 600 .7rem/1 var(--sans);
+}
+.journal-style .hero { grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); padding-block: clamp(3.75rem, 8vw, 8rem); }
+.journal-style .hero h1 { margin-block: .65rem 1.25rem; font-size: clamp(5rem, 10vw, 9rem); line-height: .82; letter-spacing: -.045em; }
+.journal-style .hero-copy .eyebrow::before { display: none; }
+.journal-style .hero-role { color: var(--ink); }
+.journal-style .button, .journal-style .style-toggle, .journal-style .site-header .language-toggle { border-radius: .25rem; }
+.journal-style .hero-figure {
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--blue);
+  border-radius: 0;
+  background: var(--teal-wash);
+  color: var(--muted);
+  box-shadow: none;
+}
+.journal-style .figure-topline { color: var(--blue); letter-spacing: .075em; }
+.journal-style .figure-topline span:last-child {
+  padding: 0;
+  border: 0;
+  color: var(--blue);
+  font: 2.25rem/1 var(--serif);
+}
+.journal-style .hero-plot { border: 1px solid var(--rule); border-radius: 0; background: white; }
+.journal-style .hero-plot img { border-radius: 0; }
+.journal-style .hero-figure figcaption strong { color: var(--ink); }
+.journal-style .hero-figure figcaption a { color: var(--blue); }
+.journal-style .hero-figure :focus-visible, .journal-style .site-footer :focus-visible { outline-color: var(--blue); }
+.journal-style .section-heading { border-top: 1px solid var(--rule); padding-top: 1.15rem; }
+.journal-style .branch-card, .journal-style .entry-card,
+.journal-style .branch-intro img, .journal-style .entry-card img,
+.journal-style .article-figure img { border-radius: 0; }
+.journal-style .branch-card { border-top-color: var(--blue); }
+.journal-style .branch-cu2o, .journal-style .career-section { background: var(--teal-wash); }
+.journal-style .publication-list { border: 0; border-top: 1px solid var(--rule); }
+.journal-style .publication { padding-inline: 0; border-bottom: 1px solid var(--rule); }
+.journal-style .publication + .publication { border-top: 0; }
+.journal-style .publication h3 { font-size: 1.7rem; line-height: 1.12; }
+.journal-style .pill {
+  border: 1px solid var(--rule);
+  border-radius: 100vw;
+  background: transparent;
+}
+.journal-style .pill:hover, .journal-style .style-toggle:hover,
+.journal-style .style-toggle[aria-pressed="true"],
+.journal-style .site-header nav a:hover, .journal-style .site-header nav a[aria-current] { background: var(--teal-wash); }
+.journal-style .page-heading h1 { font-size: clamp(3.5rem, 8vw, 7rem); letter-spacing: -.025em; }
+.journal-style .prose h2 { font-size: clamp(2rem, 3.5vw, 2.5rem); }
+.journal-style .site-footer { border-top: 1px solid var(--rule); background: transparent; color: var(--muted); }
+.journal-style .footer-name { color: var(--ink); font: 1.7rem/1.15 var(--serif); }
+.journal-style .site-footer nav a:hover { color: var(--blue); }
+
+@media (max-width: 53rem) {
+  .journal-style .hero { grid-template-columns: minmax(0, 1fr); }
+  .journal-style .hero h1 { font-size: clamp(3.3rem, 10.2vw, 6.5rem); line-height: .93; }
+}
+@media (max-width: 37rem) {
+  .journal-style .brand { font-size: 1.36rem; }
+  .journal-style .hero h1 { font-size: clamp(3rem, 12.5vw, 5.6rem); }
+  .journal-style .page-heading h1 { font-size: clamp(2.9rem, 10vw, 3.75rem); }
+}

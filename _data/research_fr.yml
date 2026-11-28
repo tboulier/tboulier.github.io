@@ -1,0 +1,18 @@
+cu2o:
+  title: Excitons de Rydberg dans Cu₂O
+  image: /assets/images/research/cu2o-setup-fr.png
+  alt: Un laser pulsé illumine un cristal d’oxyde cuivreux refroidi. La lumière émise est analysée par un spectromètre et une caméra à balayage de fente.
+  caption: Schéma de la spectroscopie d’émission résolue en temps dans l’oxyde cuivreux.
+  summary: Des excitons de type hydrogénoïde dans un semiconducteur, pour explorer de fortes non-linéarités optiques.
+cold-atoms:
+  title: Atomes froids
+  image: /assets/images/research/cold-atoms-setup-fr.png
+  alt: Deux faisceaux contrapropageants forment un réseau optique. Les atomes occupent les puits du potentiel périodique.
+  caption: Coupe schématique à une dimension d’un réseau optique.
+  summary: Interactions de Rydberg, décohérence et ingénierie de Floquet dans des gaz ultrafroids.
+exciton-polaritons:
+  title: Excitons-polaritons
+  image: /assets/images/research/polariton-setup-fr.png
+  alt: Un puits quantique semiconducteur est placé entre deux miroirs. Un laser excite la microcavité et la lumière émise est collectée.
+  caption: Schéma de l’excitation optique et de la collecte de la lumière d’une microcavité semiconductrice.
+  summary: Fluides quantiques de lumière, vortex quantifiés et compression du bruit dans des microcavités semiconductrices.

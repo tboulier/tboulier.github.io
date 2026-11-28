@@ -1,0 +1,19 @@
+<div class="branch-grid">
+  {% assign branch_ids = 'cu2o,cold-atoms,exciton-polaritons' | split: ',' %}
+  {% assign branches = site.data.research %}
+  {% assign prefix = '' %}
+  {% if page.lang == 'fr' %}
+    {% assign branches = site.data.research_fr %}
+    {% assign prefix = '/fr' %}
+  {% endif %}
+  {% for id in branch_ids %}
+    {% assign branch = branches[id] %}{% assign branch_path = site.data.research[id].url %}
+    <article class="branch-card branch-{{ id }}">
+      <img src="{{ branch.image | relative_url }}" alt="" width="1200" height="600" loading="lazy">
+      <div class="branch-card-copy">
+        <h{{ include.heading }}><a href="{{ branch_path | prepend: prefix | relative_url }}">{{ branch.title }}</a></h{{ include.heading }}>
+        <p>{{ branch.summary }}</p>
+      </div>
+    </article>
+  {% endfor %}
+</div>
